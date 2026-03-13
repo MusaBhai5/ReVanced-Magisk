@@ -1,0 +1,27 @@
+Facebook: 490.0.0.63.82  
+GooglePhotos (arm64-v8a): 7.67.0.881063292  
+GooglePhotos (arm-v7a): 7.67.0.881063292  
+Music (arm64-v8a): 8.10.52  
+Music (arm-v7a): 8.10.52  
+Music-Extended (arm64-v8a): 8.30.54  
+Music-Extended (arm-v7a): 8.30.54  
+TikTok (arm64-v8a): 36.5.4  
+TikTok (arm-v7a): 36.5.4  
+Twitch (arm64-v8a): 16.9.1  
+Twitch (arm-v7a): 16.9.1  
+Twitter (arm64-v8a): 10.86.0-release.0  
+Twitter (arm-v7a): 10.86.0-release.0  
+YouTube: 20.14.43  
+
+Install [ReVanced Microg](https://github.com/ReVanced/GmsCore/releases) for non-root YouTube and YT Music APKs  
+Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach root ReVanced YouTube and YT Music from Play Store  
+
+[ReVanced-Magisk](https://github.com/king1x32/ReVanced-Magisk)
+  
+CLI: inotia00/revanced-cli-5.0.2-all.jar  
+Patches: inotia00/patches-5.14.1.rvp  
+[Changelog](https://github.com/inotia00/revanced-patches/releases/tag/v5.14.1)
+
+CLI: j-hc/revanced-cli-5.0.0-all.jar  
+Patches: ReVanced/patches-5.50.2.rvp  
+[Changelog](https://github.com/ReVanced/revanced-patches/releases/tag/v5.50.2)  
